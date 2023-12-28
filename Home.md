@@ -16,7 +16,6 @@ Django-based web application for managing environmental data, user profiles, ale
   - [Main Features](#main-features)
   - [External API Integration](#external-api-integration)
 - [Mandatory Features](#mandatory-features)
-- [Important Notes](#important-notes)
 
 # Prerequisites
 

@@ -61,10 +61,10 @@ Start the application by running
 
 <pre><code>python manage.py runserver</code></pre>
 
-The app will be running at http://localhost:8000.
+The app will be running at http://127.0.0.1:8000.
 
 ## Usage
-Access the application by visiting http://localhost:8000/api/v1 and then the endpoint that you want.
+Access the application by visiting http://127.0.0.1:8000/api and then the endpoint that you want.
 You can use the provided API endpoints to manage environmental data, user profiles, alerts, community reporting, sustainability scoring, educational resources, and open data access.
 
 ## API Specifications

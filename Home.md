@@ -127,6 +127,6 @@ NOTE 2: All the endpoints return a status indicating what happened with the requ
 
 ### 2. API Documentation:
 
-* Fully document the API using Postman tool to enable other developers to understand how to use the API.
+* Fully document the API using [Postman tool](https://documenter.getpostman.com/view/23159659/2s9YkuaJkD) to enable other developers to understand how to use the API.
 
 This project offers diverse backend API development challenges, allowing customization based on specific needs and interests. It also provides an opportunity to learn how to integrate external APIs effectively.

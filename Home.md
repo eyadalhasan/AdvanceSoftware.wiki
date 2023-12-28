@@ -47,19 +47,19 @@ Clone the repository to your local machine
 ### Step 2: Install Dependencies
 Navigate to the project directory and run
 
-`pip install -r requirements.txt`
+<pre><code>pip install -r requirements.txt</code></pre>
 
 ### Step 3: Set Up Database
 Make sure you have MySQL installed. Update the database configurations in the settings.py file to match your MySQL setup.
 
 Apply migrations to create database tables:
 
-`python manage.py migrate`
+<pre><code>python manage.py migrate</code></pre>
 
 ### Step 4: Start the App
 Start the application by running
 
-`python manage.py runserver`
+<pre><code>python manage.py runserver</code></pre>
 
 The app will be running at http://localhost:8000.
 

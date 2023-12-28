@@ -42,28 +42,25 @@ Before running this project, make sure you have the following installed:
 ### Step 1: Clone the repository
 
 Clone the repository to your local machine
-```bash
-git clone https://github.com/your-username/ecotrack-django-backend.git
+
+`git clone https://github.com/your-username/ecotrack-django-backend.git`
 
 ### Step 2: Install Dependencies
 Navigate to the project directory and run
 
-```bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ### Step 3: Set Up Database
 Make sure you have MySQL installed. Update the database configurations in the settings.py file to match your MySQL setup.
 
 Apply migrations to create database tables:
 
-```bash
-python manage.py migrate
+`python manage.py migrate`
 
 ### Step 4: Start the App
 Start the application by running
 
-```bash
-python manage.py runserver
+`python manage.py runserver`
 
 The app will be running at http://localhost:8000.
 

@@ -105,9 +105,9 @@ Users can configure alert thresholds based on their interests.
 
 * Develop a scoring system assessing users' environmental contributions and sustainability efforts based on provided data and actions taken.
 * User gets scores according to his contributions:
-1. 5 Points for every Educational Resource he adds
-2. 2 Points for every Report he adds
-3. 1 Point for every environmental data received 
+  1. 5 Points for every Educational Resource he adds
+  2. 2 Points for every Report he adds
+  3. 1 Point for every environmental data received 
 
 ### 6. Educational Resources:
 

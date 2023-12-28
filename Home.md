@@ -90,12 +90,12 @@ NOTE 2: All the endpoints return a status indicating what happened with the requ
 
 ### 2. User Profiles:
 
-* Enable users to create and manage profiles, allowing them to track contributions and connect with others who share similar environmental concerns or locations.
+* Enable users to create and manage profiles, allowing them to track their score and to be able to add their interests.
 
 ### 3. Environmental Alerts:
 
 * Implement an alerting system notifying users of significant changes or concerning trends in environmental data.
-Users can configure alert thresholds based on their interests.
+* Users can configure alert thresholds based on their interests. (Through their user profile)
 
 ### 4. Community Reporting:
 
@@ -105,9 +105,9 @@ Users can configure alert thresholds based on their interests.
 
 * Develop a scoring system assessing users' environmental contributions and sustainability efforts based on provided data and actions taken.
 * User gets scores according to his contributions:
- 1. 5 Points for every Educational Resource he adds
- 2. 2 Points for every Report he adds
- 3. 1 Point for every environmental data received 
+ * 5 Points for every Educational Resource he adds.
+ * 2 Points for every Report he adds.
+ * 1 Point for every environmental data received.
 
 ### 6. Educational Resources:
 

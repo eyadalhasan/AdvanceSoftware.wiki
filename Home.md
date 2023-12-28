@@ -84,33 +84,33 @@ NOTE 2: All the endpoints return a status indicating what happened with the requ
 
 # Application Description
 ## Main Features
-1. Data Collection:
+### 1. Data Collection:
 
 * Users can submit environmental data from various sources, including IoT sensors, manual observations, or data uploads.
 * Data may cover air quality, temperature, humidity, water quality, biodiversity metrics, and more.
 
-2. User Profiles:
+### 2. User Profiles:
 
 * Enable users to create and manage profiles, allowing them to track contributions and connect with others who share similar environmental concerns or locations.
 
-3. Environmental Alerts:
+### 3. Environmental Alerts:
 
 * Implement an alerting system notifying users of significant changes or concerning trends in environmental data.
 Users can configure alert thresholds based on their interests.
 
-4. Community Reporting:
+### 4. Community Reporting:
 
 * Allow users to report environmental issues like pollution, deforestation, or wildlife endangerment.
 
-5. Sustainability Score:
+### 5. Sustainability Score:
 
 * Develop a scoring system assessing users' environmental contributions and sustainability efforts based on provided data and actions taken.
 
-6. Educational Resources:
+### 6. Educational Resources:
 
 * Provide educational resources, articles, and guides on environmental topics to raise awareness and educate users on sustainable practices.
 
-7. Open Data Access:
+### 7. Open Data Access:
 
 * Offer APIs for researchers, scientists, and organizations to access aggregated environmental data for research and analysis.
 
@@ -118,11 +118,11 @@ Users can configure alert thresholds based on their interests.
 * Integrate external APIs to enhance functionality and provide additional features.
 
 # Mandatory Features
-1. CRUD Operations:
+### 1. CRUD Operations:
 
 * Implement basic CRUD operations on the MySQL database for creating, retrieving, updating, and deleting application data.
 
-2. API Documentation:
+### 2. API Documentation:
 
 * Fully document the API using tools such as Swagger or Postman to enable other developers to understand how to use the API.
 
